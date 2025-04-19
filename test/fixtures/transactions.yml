@@ -1,0 +1,23 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  transaction_date: 2024-11-29 16:46:17
+  product: one
+  ref_no: MyString
+  document_type: one
+  begin_balance_qty: 1
+  balance_qty: 1
+  inc_qty: 1
+  dec_qty: 1
+  transaction_status: one
+
+two:
+  transaction_date: 2024-11-29 16:46:17
+  product: two
+  ref_no: MyString
+  document_type: two
+  begin_balance_qty: 1
+  balance_qty: 1
+  inc_qty: 1
+  dec_qty: 1
+  transaction_status: two

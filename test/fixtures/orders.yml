@@ -1,0 +1,21 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  document_type: one
+  doc_no: MyString
+  doc_date: 2024-11-28 20:42:01
+  total_qty: 1
+  total_price: 1.5
+  customer: one
+  warehouse: one
+  document_status: one
+
+two:
+  document_type: two
+  doc_no: MyString
+  doc_date: 2024-11-28 20:42:01
+  total_qty: 1
+  total_price: 1.5
+  customer: two
+  warehouse: two
+  document_status: two
